@@ -1,0 +1,14 @@
+What does TechNova Analytics specialize in?
+“TechNova Analytics is a data solutions company specializing in building cloud-native analytics platforms…”
+
+How can I access the Grafana dashboards?
+“You can log in using your company credentials at https://grafana.technova.io.”
+
+What is the default refresh interval for dashboards?
+“1 minute, configurable per dashboard.”
+
+Which Python version is used in our analytics stack?
+“Python 3.10 with Pandas, NumPy, and LangChain…”
+
+What are our security practices?
+“Access control using IAM roles, data encryption, and regular audits.”

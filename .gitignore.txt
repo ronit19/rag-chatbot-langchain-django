@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+env/
+
+# FAISS index
+backend/faiss_index/
+
+# Model caches
+.cache/
+.huggingface/
+transformers_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Streamlit cache
+.streamlit/
